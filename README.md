@@ -1,4 +1,4 @@
-# Godot 4.2 GDExtension C++ Prototype
+# Turbo Pancake (GDScript 2D platformer)
 
 This project is a rough prototype focusing on understanding how to implementa majority of a game's core logic/scripting in C++ using GDExtension. Everything is done in the code aside from UI/dialog/menu design, and scene file generation.
 

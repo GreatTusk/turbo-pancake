@@ -1,4 +1,4 @@
-class_name VirtualJoystick
+class_name VirtualJoystickTest
 extends Node2D
 
 @export var deadzone: float = 15.0
